@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airline form</title>
+    <link rel="icon" type="icon/img" href="./Logo.jpg">
+</head>
+
+<body>
+    <header>
+        <img src="./Logo.jpg" alt="Logo" width="120px" height="120px" align="right">
+        <center>
+            <font color="solid yellow">
+                <h2>Gul Khan Airways</h2>
+            </font>
+            <hr>
+            <h3>Book YourFlight</h3>
+        </center>
+    </header>
+
+    <main>
+        <h4>Simple Details</h4>
+        <form>
+
+            <label for="fname">
+                First Name:
+            </label>
+            <input type="text" id="fname" name="firstName" required maxlength="10"><br><br>
+
+            <label for="lname">
+                Last Name:
+            </label>
+            <input type="text" id="lname" name="lastName" required maxlength="10"><br><br>
+
+            <label for="email">
+                Email:
+            </label>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="call">
+                Phone:
+            </label>
+            <input type="tel" id="call" name="postalCode" required><br><br>
+
+            <label for="color">
+                Seat Color:
+            </label>
+            <input type="color" id="color" name="color" required><br><br>
+
+            <label for="Current">
+                Current Address:
+            </label>
+            <input type="text" id="Current" name="Address" reqruired maxlength="30"><br><br>
+
+            Country:
+            <Select name="Country">
+                <option value="select_your_country">Select Your Country</option>
+                <option value="Pakistan">Pakistan</option>
+                <option value="Kingdom">Kingdom</option>
+                <option value="uk">United Kingdom</option>
+                <option value="usa">United Stated of Amarika</option>
+            </Select><br><br>
+
+            City:
+            <Select name="Country">
+                <option value="select_your_country">Select Your Country</option>
+                <option value="Peshawar">Peshawar</option>
+                <option value="Karachi">Karachi</option>
+                <option value="Islamabad">Islamabad</option>
+                <option value="Lahore">Lahore</option>
+            </Select><br><br>
+
+            <label for="month">
+                Select Month:
+            </label>
+            <input type="month" id="month" name="month" required><br><br>
+
+            <label for="Date">
+                Select Date:
+            </label>
+            <input type="date" id="Date" name="Date" required><br><br>
+
+            <label for="time">
+                Select Time:
+            </label>
+            <input type="time" id="time" name="time" required><br><br>
+
+            <label for="Postal">
+                Postal Code:
+            </label>
+            <input type="number" id="Postal" name="postalCode" required><br><br>
+
+            Ticket Price:
+            <select name="Ticket Price">
+                <option value="">Select a Class</option>
+                <option value="First Class">First Class /- 842000-PKR</option>
+                <option value="Buisiness Class">Buisiness Class /- 570000-PKR</option>
+                <option value="Economics">Economics /- 430000-PKR</option>
+            </select><br><br>
+
+            Gender:
+            <label for="Male"><input type="radio" id="Male" name="gender" value="male/">Male</label>
+            <label for="Female"><input type="radio" id="Female" name="gender" value="female/"> Female</label>
+            <label for="others"><input type="radio" id="others" name="gender" value="others/">Others</label><br><br>
+
+            Select you meal:
+            <label><input type="checkbox" name="meal" value="chicker_biryani"> Chicken Biryani</label>
+            <label><input type="checkbox" name="meal" value="beef_burger"> Beef Burger</label>
+            <label><input type="checkbox" name="meal" value="shilajeet"> Shilajeet Drink</label><br><br>
+
+            <label for="Addintional">
+                Addintional Instructions: <br>
+            </label>
+            <textarea name="additional_Instructions" id="Addintional" cols="25" rows="3"
+                placeholder="Type Here..............."></textarea><br><br>
+
+            <input type="submit" value="Submit">
+            <input type="reset" value="Clear Your Form">
+        </form>
+    </main>
+</body>
+
+</html>
